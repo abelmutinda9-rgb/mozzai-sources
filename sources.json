@@ -1,0 +1,22 @@
+{
+  "minAppBuild": 5,
+  "race": {
+    "providerTimeoutMs": 6000,
+    "graceAfterFirstMs": 2500,
+    "hardDeadlineMs": 9000,
+    "validateTimeoutMs": 3500,
+    "cacheMinutes": 180
+  },
+  "config": {},
+  "plugins": [
+    { "id": "moviebox",  "name": "MovieBox",  "kinds": ["movie","tv"], "enabled": true, "priority": 100, "wave": 1 },
+    { "id": "vidrock",   "name": "VidRock",   "kinds": ["movie","tv"], "enabled": true, "priority": 90,  "wave": 1 },
+    { "id": "framex",    "name": "FrameX",    "kinds": ["movie","tv"], "enabled": true, "priority": 88,  "wave": 1 },
+    { "id": "vidzee",    "name": "VidZee",    "kinds": ["movie","tv"], "enabled": true, "priority": 80,  "wave": 1 },
+    { "id": "autoembed", "name": "AutoEmbed", "kinds": ["movie","tv"], "enabled": true, "priority": 78,  "wave": 1 },
+    { "id": "vidsrc",    "name": "VidSrc",    "kinds": ["movie","tv"], "enabled": true, "priority": 76,  "wave": 1 },
+    { "id": "purstream", "name": "PurStream", "kinds": ["movie","tv"], "enabled": true, "priority": 70,  "wave": 2 },
+    { "id": "vidprime",  "name": "VidPrime",  "kinds": ["movie","tv"], "enabled": true, "priority": 65,  "wave": 2 },
+    { "id": "xpass",     "name": "XPass",     "kinds": ["movie","tv"], "enabled": true, "priority": 60,  "wave": 2 }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "name": "MOZZAI Sources",
+  "updated": "2026-12-11T23:31:57.412Z",
+  "minAppBuild": 5,
+  "prelude": {
+    "file": "prelude.js",
+    "sha256": "77e9c35671e785974efa41826e87c43f51ce7b466f7090542f6f2d79ee0dc5ed",
+    "version": 3
+  },
+  "race": {
+    "providerTimeoutMs": 6000,
+    "graceAfterFirstMs": 2500,
+    "hardDeadlineMs": 9000,
+    "validateTimeoutMs": 3500,
+    "cacheMinutes": 180
+  },
+  "config": {},
+  "plugins": [
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 100,
+      "wave": 1,
+      "version": 2,
+      "sha256": "a4040b4b421dde348e3df0255d2e68259bfd95fffd93e288127f5f604798d8c1",
+      "file": "plugins/moviebox.js",
+      "bytes": 7951
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 90,
+      "wave": 1,
+      "version": 1,
+      "sha256": "dad11b0df2b5fedd2a307ec8deeba514b42f50d8d8a0d030d9e001faea9fdf7f",
+      "file": "plugins/vidrock.js",
+      "bytes": 3719
+    },
+    {
+      "id": "framex",
+      "name": "FrameX",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 88,
+      "wave": 1,
+      "version": 1,
+      "sha256": "9e92e0f90bcc6d52cb2c3bbfde9b9e0e269fdb7a2741c95bf152c13841943297",
+      "file": "plugins/framex.js",
+      "bytes": 1267
+    },
+    {
+      "id": "vidzee",
+      "name": "VidZee",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 80,
+      "wave": 1,
+      "version": 1,
+      "sha256": "7afa036a839dafcacf0567aa011c8f57b5ce11a25cf349d5aac9c82084709c05",
+      "file": "plugins/vidzee.js",
+      "bytes": 2519
+    },
+    {
+      "id": "autoembed",
+      "name": "AutoEmbed",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 78,
+      "wave": 1,
+      "version": 1,
+      "sha256": "4d839981f57a39c590ebf7162cb5c1ac9462d7c9d9b51167dc93f987fee62ddf",
+      "file": "plugins/autoembed.js",
+      "bytes": 3206
+    },
+    {
+      "id": "vidsrc",
+      "name": "VidSrc",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 76,
+      "wave": 1,
+      "version": 1,
+      "sha256": "48e4ab5117950ca54de19bd1b935e9220653e4047ae4fe7a084d2bba4ad666c2",
+      "file": "plugins/vidsrc.js",
+      "bytes": 2920
+    },
+    {
+      "id": "purstream",
+      "name": "PurStream",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 70,
+      "wave": 2,
+      "version": 1,
+      "sha256": "dc65bea35cd52917053285d96c5b262d56fb2979170f2443562a765710787b66",
+      "file": "plugins/purstream.js",
+      "bytes": 7045
+    },
+    {
+      "id": "vidprime",
+      "name": "VidPrime",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 65,
+      "wave": 2,
+      "version": 1,
+      "sha256": "3fe5a10db57634c454bbe8005398d3c400d7edc51d46547b40b6e1ecd386e5cd",
+      "file": "plugins/vidprime.js",
+      "bytes": 1162
+    },
+    {
+      "id": "xpass",
+      "name": "XPass",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 60,
+      "wave": 2,
+      "version": 1,
+      "sha256": "f129cbd95124306dfced6ba8054f8da42701896f6d33a89b79a6ba77da0b12dd",
+      "file": "plugins/xpass.js",
+      "bytes": 4400
+    }
+  ]
+}
