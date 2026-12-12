@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "MOZZAI Sources",
-  "updated": "2026-12-12T00:01:40.251Z",
+  "updated": "2026-12-12T00:29:05.148Z",
   "minAppBuild": 5,
   "prelude": {
     "file": "prelude.js",
@@ -61,6 +61,21 @@
       "sha256": "9e92e0f90bcc6d52cb2c3bbfde9b9e0e269fdb7a2741c95bf152c13841943297",
       "file": "plugins/framex.js",
       "bytes": 1267
+    },
+    {
+      "id": "vidlink",
+      "name": "VidLink",
+      "kinds": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "priority": 85,
+      "wave": 1,
+      "version": 1,
+      "sha256": "4ce518a1aae152605c7bd16c24aac3eb057f68a5f3f9a073332c4b4f5162a723",
+      "file": "plugins/vidlink.js",
+      "bytes": 4053
     },
     {
       "id": "vidzee",
