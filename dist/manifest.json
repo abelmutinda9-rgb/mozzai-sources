@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "name": "MOZZAI Sources",
-  "updated": "2026-12-12T00:29:44.638Z",
+  "updated": "2026-12-12T00:41:11.007Z",
   "minAppBuild": 5,
   "prelude": {
     "file": "prelude.js",
-    "sha256": "77e9c35671e785974efa41826e87c43f51ce7b466f7090542f6f2d79ee0dc5ed",
-    "version": 3
+    "sha256": "a2361cb52048950f2764dd96a256998b4e75323fa953aac68f15e368154b12a7",
+    "version": 4
   },
   "race": {
     "providerTimeoutMs": 6000,
@@ -166,6 +166,34 @@
       "sha256": "f129cbd95124306dfced6ba8054f8da42701896f6d33a89b79a6ba77da0b12dd",
       "file": "plugins/xpass.js",
       "bytes": 4400
+    },
+    {
+      "id": "kickassanime",
+      "name": "KickAssAnime",
+      "kinds": [
+        "anime"
+      ],
+      "enabled": true,
+      "priority": 90,
+      "wave": 1,
+      "version": 1,
+      "sha256": "48f3f8f9b60ce7d06e558b80d0d14700185bb50ba152d9b910886eb8be8619a6",
+      "file": "plugins/kickassanime.js",
+      "bytes": 20869
+    },
+    {
+      "id": "animeheaven",
+      "name": "AnimeHeaven",
+      "kinds": [
+        "anime"
+      ],
+      "enabled": true,
+      "priority": 85,
+      "wave": 1,
+      "version": 1,
+      "sha256": "d2dba1c3950b759da1638b3dbf8e56eb801d53b35f6e13a01ab06c15280a1ec0",
+      "file": "plugins/animeheaven.js",
+      "bytes": 26408
     }
   ]
 }

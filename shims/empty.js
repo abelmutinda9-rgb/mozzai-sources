@@ -1,0 +1,1 @@
+export default {}; export const readFileSync=()=>{throw new Error('no fs')}; export const mkdirSync=()=>{}; export const existsSync=()=>false; export const writeFile=async()=>{}; export const unlink=async()=>{}; export const join=(...a)=>a.join('/'); export const dirname=(p)=>p; export const fileURLToPath=(u)=>String(u);

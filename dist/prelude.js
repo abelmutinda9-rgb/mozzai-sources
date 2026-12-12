@@ -108,6 +108,13 @@
       remove: (k) => native("mzStorage", { op: "remove", key: k }),
     },
     log: (...a) => { try { native("mzLog", { msg: a.map((x) => (typeof x === "string" ? x : JSON.stringify(x))).join(" ") }); } catch (_) {} },
+    // Called by the app: call any plugin method (anime episodes/watch etc).
+    async call(id, method, args) {
+      const p = plugins[id];
+      if (!p || typeof p[method] !== "function") return { ok: false, error: "missing " + id + "." + method };
+      try { return { ok: true, value: await p[method](...(args || [])) }; }
+      catch (e) { return { ok: false, error: String((e && e.message) || e) }; }
+    },
     // Called by the app: run one plugin and return normalized streams.
     async run(id, req) {
       const p = plugins[id];

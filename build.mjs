@@ -9,7 +9,7 @@ const alias = {
   "node:crypto": resolve("shims/crypto-global.js"), crypto: resolve("shims/crypto-global.js"),
   "node:vm": resolve("shims/vm.js"), vm: resolve("shims/vm.js"),
   "node:buffer": resolve("shims/buffer-global.js"), buffer: resolve("shims/buffer-global.js"), stream: "stream-browserify", "node:stream": "stream-browserify",
-  "node:events": "events", "node:util": "util", "node:process": "process",
+  "node:events": "events", "node:fs": resolve("shims/empty.js"), "node:fs/promises": resolve("shims/empty.js"), "node:path": resolve("shims/empty.js"), "node:url": resolve("shims/empty.js"), "node:util": "util", "node:process": "process",
 };
 const sha = (s) => createHash("sha256").update(s).digest("hex");
 const prev = (() => { try { return JSON.parse(readFileSync("manifest.json", "utf8")); } catch { return null; } })();
